@@ -1,0 +1,483 @@
+{
+  "method": "within_model_pooled_pca5_loocv",
+  "description": "Within-model PCA-5 + LOOCV, pooled across models. Correlation via Fisher z.",
+  "fig4": {
+    "panel_a": {
+      "MEB_96S": {
+        "pooled_r2": 0.4035,
+        "n": 379,
+        "n_models": 3,
+        "models": {
+          "\uc544\uc6b0\ub514 Q4 e-tron 82kWh": {
+            "n": 195,
+            "r2": 0.2202
+          },
+          "\ud3ed\uc2a4\ubc14\uac90 ID.4 pro 82kWh": {
+            "n": 163,
+            "r2": 0.3368
+          },
+          "\ud3ed\uc2a4\ubc14\uac90 ID.5 pro 82kWh": {
+            "n": 21,
+            "r2": 0.4123
+          }
+        }
+      },
+      "EV6_platform": {
+        "pooled_r2": 0.6253,
+        "n": 226,
+        "n_models": 7,
+        "models": {
+          "EV6 LONGRANGE": {
+            "n": 115,
+            "r2": 0.51
+          },
+          "GV60": {
+            "n": 12,
+            "r2": -0.3962
+          },
+          "GV70": {
+            "n": 7,
+            "r2": 0.6506
+          },
+          "IONIQ5 LONGRANGE 2022": {
+            "n": 52,
+            "r2": 0.7274
+          },
+          "IONIQ5 N NE": {
+            "n": 7,
+            "r2": 0.8823
+          },
+          "IONIQ6 LONGRANGE": {
+            "n": 13,
+            "r2": -0.0461
+          },
+          "THE NEW IONIQ5 LONGRANGE": {
+            "n": 20,
+            "r2": 0.4566
+          }
+        }
+      },
+      "Commercial_90S": {
+        "pooled_r2": 0.7537,
+        "n": 100,
+        "n_models": 2,
+        "models": {
+          "BONGO3": {
+            "n": 46,
+            "r2": 0.626
+          },
+          "PORTER2": {
+            "n": 54,
+            "r2": 0.8181
+          }
+        }
+      },
+      "Niro_Kona_98S": {
+        "pooled_r2": 0.8546,
+        "n": 87,
+        "n_models": 3,
+        "models": {
+          "KONA LONGRANGE": {
+            "n": 26,
+            "r2": 0.896
+          },
+          "NIRO LONGRANGE": {
+            "n": 32,
+            "r2": 0.7769
+          },
+          "NIRO PLUS": {
+            "n": 29,
+            "r2": 0.912
+          }
+        }
+      },
+      "IONIQ5": {
+        "pooled_r2": 0.345,
+        "n": 81,
+        "n_models": 1,
+        "models": {
+          "IONIQ5 LONGRANGE": {
+            "n": 81,
+            "r2": 0.345
+          }
+        }
+      }
+    },
+    "panel_b": {
+      "MEB_96S": {
+        "km_only": 0.276,
+        "wdf": 0.4035,
+        "combined": 0.4355,
+        "partial_wdf": 0.1595
+      },
+      "EV6_platform": {
+        "km_only": 0.2236,
+        "wdf": 0.6253,
+        "combined": 0.6367,
+        "partial_wdf": 0.4131
+      },
+      "Commercial_90S": {
+        "km_only": -0.0691,
+        "wdf": 0.7537,
+        "combined": 0.7642,
+        "partial_wdf": 0.8333
+      },
+      "Niro_Kona_98S": {
+        "km_only": -0.0596,
+        "wdf": 0.848,
+        "combined": 0.8476,
+        "partial_wdf": 0.9072
+      },
+      "IONIQ5": {
+        "km_only": -0.0328,
+        "wdf": 0.345,
+        "combined": 0.3582,
+        "partial_wdf": 0.391
+      }
+    }
+  },
+  "fig7": {
+    "panel_a": {
+      "MEB_96S": {
+        "pooled_rho": 0.717,
+        "pooled_p": 0.0,
+        "n": 288,
+        "n_models": 3,
+        "models": [
+          {
+            "model": "\uc544\uc6b0\ub514 Q4 e-tron 82kWh",
+            "n": 156,
+            "rho": 0.7320961049014443,
+            "p": 1.840587033307526e-27
+          },
+          {
+            "model": "\ud3ed\uc2a4\ubc14\uac90 ID.4 pro 82kWh",
+            "n": 121,
+            "rho": 0.7385862109887069,
+            "p": 4.117490100401724e-22
+          },
+          {
+            "model": "\ud3ed\uc2a4\ubc14\uac90 ID.5 pro 82kWh",
+            "n": 11,
+            "rho": -0.36363636363636365,
+            "p": 0.2716375409938228
+          }
+        ]
+      },
+      "EV6_platform": {
+        "pooled_rho": 0.6877,
+        "pooled_p": 0.0,
+        "n": 157,
+        "n_models": 5,
+        "models": [
+          {
+            "model": "EV6 LONGRANGE",
+            "n": 86,
+            "rho": 0.6580120479744894,
+            "p": 5.821384398687287e-12
+          },
+          {
+            "model": "GV60",
+            "n": 8,
+            "rho": 0.6904761904761906,
+            "p": 0.057990318164572716
+          },
+          {
+            "model": "IONIQ5 LONGRANGE 2022",
+            "n": 39,
+            "rho": 0.8236842105263158,
+            "p": 1.1966461922850514e-10
+          },
+          {
+            "model": "IONIQ6 LONGRANGE",
+            "n": 8,
+            "rho": 0.6904761904761906,
+            "p": 0.057990318164572716
+          },
+          {
+            "model": "THE NEW IONIQ5 LONGRANGE",
+            "n": 16,
+            "rho": 0.27941176470588236,
+            "p": 0.29461765356841446
+          }
+        ]
+      },
+      "Commercial_90S": {
+        "pooled_rho": 0.7158,
+        "pooled_p": 1.2301271112846734e-13,
+        "n": 74,
+        "n_models": 2,
+        "models": [
+          {
+            "model": "BONGO3",
+            "n": 32,
+            "rho": 0.8047483762842249,
+            "p": 2.83242373970364e-08
+          },
+          {
+            "model": "PORTER2",
+            "n": 42,
+            "rho": 0.6295530980411571,
+            "p": 7.951960965217057e-06
+          }
+        ]
+      },
+      "Niro_Kona_98S": {
+        "pooled_rho": 0.6033,
+        "pooled_p": 3.6110553705892556e-05,
+        "n": 41,
+        "n_models": 2,
+        "models": [
+          {
+            "model": "KONA LONGRANGE",
+            "n": 23,
+            "rho": 0.4229249011857708,
+            "p": 0.0443623775730566
+          },
+          {
+            "model": "NIRO LONGRANGE",
+            "n": 18,
+            "rho": 0.7729618163054695,
+            "p": 0.00016913916228325986
+          }
+        ]
+      },
+      "IONIQ5": {
+        "pooled_rho": 0.6786,
+        "pooled_p": 2.515740504804853e-09,
+        "n": 55,
+        "n_models": 1,
+        "models": [
+          {
+            "model": "IONIQ5 LONGRANGE",
+            "n": 55,
+            "rho": 0.67862618839621,
+            "p": 1.2426916170944895e-08
+          }
+        ]
+      }
+    },
+    "panel_b": {
+      "MEB_96S": {
+        "bins_to_kwh": {
+          "pooled_r2": 0.3986,
+          "n": 288,
+          "n_models": 3,
+          "models": {
+            "\uc544\uc6b0\ub514 Q4 e-tron 82kWh": {
+              "n": 156,
+              "r2": 0.3444
+            },
+            "\ud3ed\uc2a4\ubc14\uac90 ID.4 pro 82kWh": {
+              "n": 121,
+              "r2": 0.3571
+            },
+            "\ud3ed\uc2a4\ubc14\uac90 ID.5 pro 82kWh": {
+              "n": 11,
+              "r2": -0.6166
+            }
+          }
+        },
+        "bins_to_peak_v": {
+          "pooled_r2": 0.3288,
+          "n": 288,
+          "n_models": 3,
+          "models": {
+            "\uc544\uc6b0\ub514 Q4 e-tron 82kWh": {
+              "n": 156,
+              "r2": 0.325
+            },
+            "\ud3ed\uc2a4\ubc14\uac90 ID.4 pro 82kWh": {
+              "n": 121,
+              "r2": 0.2747
+            },
+            "\ud3ed\uc2a4\ubc14\uac90 ID.5 pro 82kWh": {
+              "n": 11,
+              "r2": 0.0197
+            }
+          }
+        }
+      },
+      "EV6_platform": {
+        "bins_to_kwh": {
+          "pooled_r2": 0.253,
+          "n": 157,
+          "n_models": 5,
+          "models": {
+            "EV6 LONGRANGE": {
+              "n": 86,
+              "r2": 0.5383
+            },
+            "GV60": {
+              "n": 8,
+              "r2": -4.646
+            },
+            "IONIQ5 LONGRANGE 2022": {
+              "n": 39,
+              "r2": 0.6499
+            },
+            "IONIQ6 LONGRANGE": {
+              "n": 8,
+              "r2": 0.4694
+            },
+            "THE NEW IONIQ5 LONGRANGE": {
+              "n": 16,
+              "r2": 0.6245
+            }
+          }
+        },
+        "bins_to_peak_v": {
+          "pooled_r2": 0.3885,
+          "n": 164,
+          "n_models": 6,
+          "models": {
+            "EV6 LONGRANGE": {
+              "n": 86,
+              "r2": 0.5383
+            },
+            "GV60": {
+              "n": 8,
+              "r2": -0.4402
+            },
+            "GV70": {
+              "n": 7,
+              "r2": 0.1709
+            },
+            "IONIQ5 LONGRANGE 2022": {
+              "n": 39,
+              "r2": 0.623
+            },
+            "IONIQ6 LONGRANGE": {
+              "n": 8,
+              "r2": -1.4919
+            },
+            "THE NEW IONIQ5 LONGRANGE": {
+              "n": 16,
+              "r2": -0.1446
+            }
+          }
+        }
+      },
+      "Commercial_90S": {
+        "bins_to_kwh": {
+          "pooled_r2": 0.7625,
+          "n": 74,
+          "n_models": 2,
+          "models": {
+            "BONGO3": {
+              "n": 32,
+              "r2": 0.6363
+            },
+            "PORTER2": {
+              "n": 42,
+              "r2": 0.7859
+            }
+          }
+        },
+        "bins_to_peak_v": {
+          "pooled_r2": 0.244,
+          "n": 74,
+          "n_models": 2,
+          "models": {
+            "BONGO3": {
+              "n": 32,
+              "r2": 0.5281
+            },
+            "PORTER2": {
+              "n": 42,
+              "r2": 0.049
+            }
+          }
+        }
+      },
+      "Niro_Kona_98S": {
+        "bins_to_kwh": {
+          "pooled_r2": 0.768,
+          "n": 41,
+          "n_models": 2,
+          "models": {
+            "KONA LONGRANGE": {
+              "n": 23,
+              "r2": 0.8759
+            },
+            "NIRO LONGRANGE": {
+              "n": 18,
+              "r2": 0.584
+            }
+          }
+        },
+        "bins_to_peak_v": {
+          "pooled_r2": 0.0364,
+          "n": 41,
+          "n_models": 2,
+          "models": {
+            "KONA LONGRANGE": {
+              "n": 23,
+              "r2": -0.0704
+            },
+            "NIRO LONGRANGE": {
+              "n": 18,
+              "r2": 0.123
+            }
+          }
+        }
+      },
+      "IONIQ5": {
+        "bins_to_kwh": {
+          "pooled_r2": 0.7421,
+          "n": 55,
+          "n_models": 1,
+          "models": {
+            "IONIQ5 LONGRANGE": {
+              "n": 55,
+              "r2": 0.7421
+            }
+          }
+        },
+        "bins_to_peak_v": {
+          "pooled_r2": 0.5124,
+          "n": 55,
+          "n_models": 1,
+          "models": {
+            "IONIQ5 LONGRANGE": {
+              "n": 55,
+              "r2": 0.5124
+            }
+          }
+        }
+      }
+    },
+    "panel_c": {
+      "MEB_96S": {
+        "bins_only_r2": 0.3986,
+        "augmented_r2": 0.6155,
+        "delta": 0.2169,
+        "n": 288
+      },
+      "EV6_platform": {
+        "bins_only_r2": 0.253,
+        "augmented_r2": 0.3339,
+        "delta": 0.0809,
+        "n": 157
+      },
+      "Commercial_90S": {
+        "bins_only_r2": 0.7625,
+        "augmented_r2": 0.7576,
+        "delta": -0.0049,
+        "n": 74
+      },
+      "Niro_Kona_98S": {
+        "bins_only_r2": 0.768,
+        "augmented_r2": 0.7335,
+        "delta": -0.0345,
+        "n": 41
+      },
+      "IONIQ5": {
+        "bins_only_r2": 0.7421,
+        "augmented_r2": 0.7264,
+        "delta": -0.0157,
+        "n": 55
+      }
+    }
+  }
+}

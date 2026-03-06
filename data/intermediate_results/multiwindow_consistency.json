@@ -1,0 +1,52 @@
+{
+  "EV6": {
+    "n_vehicles": 59,
+    "n_pairs": 1711,
+    "ratio_cv_median": 4.490423698828107,
+    "ratio_cv_p25": 2.859406340586867,
+    "ratio_cv_p75": 6.918328471385418,
+    "pct_below_5": 56.98421975452952,
+    "pct_below_10": 85.8562244301578,
+    "verdict": "PASS \u2713"
+  },
+  "MEB": {
+    "n_vehicles": 93,
+    "n_pairs": 2000,
+    "ratio_cv_median": 5.794100389075059,
+    "ratio_cv_p25": 3.256671587479191,
+    "ratio_cv_p75": 9.146714931966587,
+    "pct_below_5": 42.95,
+    "pct_below_10": 79.65,
+    "verdict": "MARGINAL"
+  },
+  "IONIQ5": {
+    "n_vehicles": 36,
+    "n_pairs": 630,
+    "ratio_cv_median": 4.326969778096098,
+    "ratio_cv_p25": 2.697848066946074,
+    "ratio_cv_p75": 6.18247747888409,
+    "pct_below_5": 58.88888888888889,
+    "pct_below_10": 93.33333333333333,
+    "verdict": "PASS \u2713"
+  },
+  "Commercial": {
+    "n_vehicles": 51,
+    "n_pairs": 1275,
+    "ratio_cv_median": 4.800748632702341,
+    "ratio_cv_p25": 3.078166426846755,
+    "ratio_cv_p75": 6.946421448831835,
+    "pct_below_5": 51.921568627450974,
+    "pct_below_10": 89.33333333333333,
+    "verdict": "PASS \u2713"
+  },
+  "Niro_Kona": {
+    "n_vehicles": 33,
+    "n_pairs": 528,
+    "ratio_cv_median": 7.0814428412751536,
+    "ratio_cv_p25": 4.467219856298758,
+    "ratio_cv_p75": 10.809325385819026,
+    "pct_below_5": 30.87121212121212,
+    "pct_below_10": 71.02272727272727,
+    "verdict": "MARGINAL"
+  }
+}

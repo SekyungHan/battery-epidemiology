@@ -1,0 +1,320 @@
+{
+  "phase7a_pairwise_transfer": {
+    "MEB_96S\u2192EV6_platform": -0.434,
+    "MEB_96S\u2192Commercial_90S": -0.0105,
+    "MEB_96S\u2192Niro_Kona_98S": -1.4996,
+    "MEB_96S\u2192IONIQ5": -0.0771,
+    "EV6_platform\u2192MEB_96S": -0.5101,
+    "EV6_platform\u2192Commercial_90S": 0.6632,
+    "EV6_platform\u2192Niro_Kona_98S": -0.06,
+    "EV6_platform\u2192IONIQ5": 0.6323,
+    "Commercial_90S\u2192MEB_96S": -0.273,
+    "Commercial_90S\u2192EV6_platform": 0.0822,
+    "Commercial_90S\u2192Niro_Kona_98S": 0.0223,
+    "Commercial_90S\u2192IONIQ5": 0.4218,
+    "Niro_Kona_98S\u2192MEB_96S": -0.1615,
+    "Niro_Kona_98S\u2192EV6_platform": 0.0978,
+    "Niro_Kona_98S\u2192Commercial_90S": 0.4731,
+    "Niro_Kona_98S\u2192IONIQ5": 0.3288,
+    "IONIQ5\u2192MEB_96S": -4.6343,
+    "IONIQ5\u2192EV6_platform": 0.2394,
+    "IONIQ5\u2192Commercial_90S": 0.0915,
+    "IONIQ5\u2192Niro_Kona_98S": -1.8109
+  },
+  "phase7b_universal_threshold": {
+    "best_accuracy_thr": 3.67,
+    "best_accuracy": 0.814,
+    "best_f1_thr": 3.73,
+    "best_f1": 0.613,
+    "per_subgroup": {
+      "MEB_96S": {
+        "n": 343,
+        "acc": 0.799,
+        "prec": 0.774,
+        "rec": 0.279
+      },
+      "EV6_platform": {
+        "n": 169,
+        "acc": 0.84,
+        "prec": 0.667,
+        "rec": 0.683
+      },
+      "Commercial_90S": {
+        "n": 81,
+        "acc": 0.889,
+        "prec": 0.739,
+        "rec": 0.85
+      },
+      "Niro_Kona_98S": {
+        "n": 57,
+        "acc": 0.737,
+        "prec": 0.471,
+        "rec": 0.571
+      },
+      "IONIQ5": {
+        "n": 56,
+        "acc": 0.804,
+        "prec": 0.6,
+        "rec": 0.643
+      }
+    },
+    "loso_threshold": {
+      "MEB_96S": {
+        "train_thr": 3.66,
+        "train_acc": 0.835,
+        "test_acc": 0.77,
+        "n_test": 343
+      },
+      "EV6_platform": {
+        "train_thr": 3.67,
+        "train_acc": 0.806,
+        "test_acc": 0.84,
+        "n_test": 169
+      },
+      "Commercial_90S": {
+        "train_thr": 3.67,
+        "train_acc": 0.805,
+        "test_acc": 0.889,
+        "n_test": 81
+      },
+      "Niro_Kona_98S": {
+        "train_thr": 3.67,
+        "train_acc": 0.821,
+        "test_acc": 0.737,
+        "n_test": 57
+      },
+      "IONIQ5": {
+        "train_thr": 3.67,
+        "train_acc": 0.815,
+        "test_acc": 0.804,
+        "n_test": 56
+      }
+    }
+  },
+  "phase7c_sg_stats": {
+    "MEB_96S": {
+      "n": 343,
+      "pv_iqr": 0.2165,
+      "pv_std": 0.1299,
+      "pv_kwh_rho": 0.688,
+      "bins_to_pv": 0.4413,
+      "bins_to_kwh": 0.3537,
+      "aug_pv_to_kwh": 0.4219,
+      "aug_gain": 0.0683
+    },
+    "EV6_platform": {
+      "n": 169,
+      "pv_iqr": 0.417,
+      "pv_std": 0.1837,
+      "pv_kwh_rho": 0.721,
+      "bins_to_pv": 0.4562,
+      "bins_to_kwh": 0.3658,
+      "aug_pv_to_kwh": 0.4152,
+      "aug_gain": 0.0494
+    },
+    "Commercial_90S": {
+      "n": 81,
+      "pv_iqr": 0.2781,
+      "pv_std": 0.1778,
+      "pv_kwh_rho": 0.69,
+      "bins_to_pv": 0.1799,
+      "bins_to_kwh": 0.5918,
+      "aug_pv_to_kwh": 0.5808,
+      "aug_gain": -0.011
+    },
+    "Niro_Kona_98S": {
+      "n": 57,
+      "pv_iqr": 0.1048,
+      "pv_std": 0.1454,
+      "pv_kwh_rho": 0.326,
+      "bins_to_pv": -0.027,
+      "bins_to_kwh": 0.2213,
+      "aug_pv_to_kwh": 0.2676,
+      "aug_gain": 0.0463
+    },
+    "IONIQ5": {
+      "n": 56,
+      "pv_iqr": 0.3772,
+      "pv_std": 0.1952,
+      "pv_kwh_rho": 0.717,
+      "bins_to_pv": 0.2518,
+      "bins_to_kwh": 0.548,
+      "aug_pv_to_kwh": 0.5868,
+      "aug_gain": 0.0388
+    }
+  },
+  "phase7d_single_features": {
+    "peak_v": {
+      "MEB_96S": 0.0683,
+      "EV6_platform": 0.0494,
+      "Commercial_90S": -0.011,
+      "Niro_Kona_98S": 0.0463,
+      "IONIQ5": 0.0388
+    },
+    "mean_band_36_38": {
+      "MEB_96S": -0.018,
+      "EV6_platform": 0.001,
+      "Commercial_90S": 0.0051,
+      "Niro_Kona_98S": -0.0043,
+      "IONIQ5": 0.0397
+    },
+    "ratio_mid_hi": {
+      "MEB_96S": 0.0162,
+      "EV6_platform": 0.0107,
+      "Commercial_90S": 0.0035,
+      "Niro_Kona_98S": -0.0506,
+      "IONIQ5": 0.0344
+    },
+    "session_dqdv": {
+      "MEB_96S": 0.0594,
+      "EV6_platform": -0.0132,
+      "Commercial_90S": 0.0265,
+      "Niro_Kona_98S": 0.0737,
+      "IONIQ5": 0.0087
+    },
+    "peak_h": {
+      "MEB_96S": -0.0063,
+      "EV6_platform": -0.0087,
+      "Commercial_90S": -0.0044,
+      "Niro_Kona_98S": 0.063,
+      "IONIQ5": -0.0152
+    },
+    "mean_band_35_37": {
+      "MEB_96S": -0.0492,
+      "EV6_platform": 0.033,
+      "Commercial_90S": 0.0074,
+      "Niro_Kona_98S": -0.0729,
+      "IONIQ5": -0.0114
+    },
+    "mean_band_37_39": {
+      "MEB_96S": 0.0029,
+      "EV6_platform": -0.0219,
+      "Commercial_90S": 0.0136,
+      "Niro_Kona_98S": -0.0214,
+      "IONIQ5": 0.1954
+    },
+    "mean_band_38_40": {
+      "MEB_96S": 0.1608,
+      "EV6_platform": -0.0233,
+      "Commercial_90S": 0.0042,
+      "Niro_Kona_98S": 0.0016,
+      "IONIQ5": 0.0477
+    }
+  },
+  "phase7d_two_features": {
+    "peak_v+mean_band_36_38": {
+      "MEB_96S": 0.0565,
+      "EV6_platform": 0.046,
+      "Commercial_90S": -0.0084,
+      "Niro_Kona_98S": -0.0883,
+      "IONIQ5": 0.0617
+    },
+    "peak_v+ratio_mid_hi": {
+      "MEB_96S": 0.089,
+      "EV6_platform": 0.0597,
+      "Commercial_90S": -0.0221,
+      "Niro_Kona_98S": -0.1747,
+      "IONIQ5": 0.0534
+    },
+    "peak_v+session_dqdv": {
+      "MEB_96S": 0.1449,
+      "EV6_platform": 0.0392,
+      "Commercial_90S": 0.0066,
+      "Niro_Kona_98S": 0.0681,
+      "IONIQ5": 0.0371
+    },
+    "mean_band_36_38+ratio_mid_hi": {
+      "MEB_96S": -0.0359,
+      "EV6_platform": -0.0047,
+      "Commercial_90S": -0.0024,
+      "Niro_Kona_98S": -0.1311,
+      "IONIQ5": 0.0585
+    },
+    "mean_band_36_38+session_dqdv": {
+      "MEB_96S": 0.0177,
+      "EV6_platform": -0.0283,
+      "Commercial_90S": 0.0058,
+      "Niro_Kona_98S": -0.0109,
+      "IONIQ5": 0.0477
+    },
+    "ratio_mid_hi+session_dqdv": {
+      "MEB_96S": 0.0715,
+      "EV6_platform": -0.0319,
+      "Commercial_90S": 0.001,
+      "Niro_Kona_98S": -0.1268,
+      "IONIQ5": 0.0763
+    }
+  },
+  "phase7e_target_comparison": {
+    "MEB_96S": {
+      "kWh/%SOC": {
+        "n": 379,
+        "cv_r2": 0.3202
+      },
+      "peak_v": {
+        "n": 343,
+        "cv_r2": 0.4413
+      },
+      "DCIR": {
+        "n": 300,
+        "cv_r2": -0.0355
+      }
+    },
+    "EV6_platform": {
+      "kWh/%SOC": {
+        "n": 226,
+        "cv_r2": 0.3872
+      },
+      "peak_v": {
+        "n": 170,
+        "cv_r2": 0.4601
+      },
+      "DCIR": {
+        "n": 203,
+        "cv_r2": 0.1107
+      }
+    },
+    "Commercial_90S": {
+      "kWh/%SOC": {
+        "n": 100,
+        "cv_r2": 0.6932
+      },
+      "peak_v": {
+        "n": 81,
+        "cv_r2": 0.1799
+      },
+      "DCIR": {
+        "n": 95,
+        "cv_r2": -0.3677
+      }
+    },
+    "Niro_Kona_98S": {
+      "kWh/%SOC": {
+        "n": 99,
+        "cv_r2": 0.5335
+      },
+      "peak_v": {
+        "n": 57,
+        "cv_r2": -0.027
+      },
+      "DCIR": {
+        "n": 87,
+        "cv_r2": 0.1877
+      }
+    },
+    "IONIQ5": {
+      "kWh/%SOC": {
+        "n": 81,
+        "cv_r2": 0.3028
+      },
+      "peak_v": {
+        "n": 56,
+        "cv_r2": 0.2518
+      },
+      "DCIR": {
+        "n": 67,
+        "cv_r2": -0.3173
+      }
+    }
+  }
+}

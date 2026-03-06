@@ -1,0 +1,74 @@
+{
+  "EV6": {
+    "n_unfiltered": 180,
+    "rho_unfiltered": 0.0193,
+    "p_unfiltered": 0.7971246902994922,
+    "ci_unfiltered_95": [
+      -0.124,
+      0.1722
+    ],
+    "n_cc_filtered": 39,
+    "rho_cc_filtered": 0.1026,
+    "p_cc_filtered": 0.5342310929107098,
+    "ci_cc_fisher_95": [
+      -0.22,
+      0.405
+    ],
+    "ground_truth_n": 27,
+    "ground_truth_dq_cv_pct": 7.1
+  },
+  "IONIQ5": {
+    "n_unfiltered": 63,
+    "rho_unfiltered": -0.1839,
+    "p_unfiltered": 0.14897617727781995,
+    "ci_unfiltered_95": [
+      -0.4168,
+      0.0621
+    ],
+    "n_cc_filtered": 19,
+    "rho_cc_filtered": 0.6192,
+    "p_cc_filtered": 0.004695565526307549,
+    "ci_cc_fisher_95": [
+      0.2296,
+      0.8378
+    ],
+    "ground_truth_n": 10,
+    "ground_truth_dq_cv_pct": 1.4
+  },
+  "Commercial": {
+    "n_unfiltered": 81,
+    "rho_unfiltered": 0.4306,
+    "p_unfiltered": 5.9965161683120186e-05,
+    "ci_unfiltered_95": [
+      0.2538,
+      0.561
+    ],
+    "n_cc_filtered": 28,
+    "rho_cc_filtered": 0.242,
+    "p_cc_filtered": 0.2146787464072904,
+    "ci_cc_fisher_95": [
+      -0.1441,
+      0.5642
+    ],
+    "ground_truth_n": 24,
+    "ground_truth_dq_cv_pct": 3.6
+  },
+  "Niro_Kona": {
+    "n_unfiltered": 61,
+    "rho_unfiltered": 0.2454,
+    "p_unfiltered": 0.05666110946331026,
+    "ci_unfiltered_95": [
+      0.0108,
+      0.4697
+    ],
+    "n_cc_filtered": 23,
+    "rho_cc_filtered": 0.1684,
+    "p_cc_filtered": 0.4424326874171379,
+    "ci_cc_fisher_95": [
+      -0.262,
+      0.5429
+    ],
+    "ground_truth_n": 23,
+    "ground_truth_dq_cv_pct": 9.6
+  }
+}

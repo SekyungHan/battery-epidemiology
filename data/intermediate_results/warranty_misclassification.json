@@ -1,0 +1,34 @@
+{
+  "n_vehicles": 420,
+  "n_subgroups": 5,
+  "subgroups": [
+    "Commercial_90S",
+    "EV3_93S",
+    "EV6_platform",
+    "IONIQ5",
+    "Niro_Kona_98S"
+  ],
+  "normalization": "per_subgroup_p90",
+  "regression": {
+    "slope": 0.020787,
+    "intercept": 96.0698,
+    "r_squared": 0.00116,
+    "p_value": 0.48577,
+    "se": 0.029795
+  },
+  "variance": {
+    "bms_std": 3.8375,
+    "dq_std": 6.2959,
+    "ratio": 0.6095
+  },
+  "rank_disagreement": {
+    "bottom_10pct_missed": 39,
+    "bottom_10pct_total": 42,
+    "kendall_tau": 0.064
+  },
+  "healthy_soh95": {
+    "n": 371,
+    "dq_min": 70.9,
+    "dq_max": 142.2
+  }
+}
